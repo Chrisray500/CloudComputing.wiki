@@ -9,6 +9,6 @@
 ![Screenshot (676)](https://user-images.githubusercontent.com/102521710/173211413-d3b04b89-fb7f-4c2c-89e2-56a0e5b16de0.png)
 20 rows
 
-6.
+no 5. dan 6.
 ![Screenshot (677)](https://user-images.githubusercontent.com/102521710/173211433-a66715f6-cb30-48bb-a805-6d9322b84e07.png)
 
